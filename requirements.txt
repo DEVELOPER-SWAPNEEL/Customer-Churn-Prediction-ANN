@@ -1,0 +1,34 @@
+##########################################################
+# 🚀 CUSTOMER CHURN PREDICTION — DEEP LEARNING PROJECT 🚀 #
+# ------------------------------------------------------- #
+# Created by: Swapneel Purohit                            #
+# Description: Powering intelligent churn insights with   #
+#               Artificial Neural Networks (ANN) 💡        #
+##########################################################
+
+# 🔹 Core Data & Math Libraries
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# 🔹 Machine Learning & Deep Learning Frameworks
+scikit-learn==1.5.2
+tensorflow==2.16.1
+keras==3.3.3
+
+# 🔹 Notebook & Interactive Tools
+jupyter==1.0.0
+ipython==8.26.0
+notebook==7.2.2
+
+# 🔹 Optional: Clean visuals & progress tracking
+tqdm==4.66.5
+prettytable==3.10.0
+rich==13.8.1
+
+##########################################################
+# 💡 HOW TO INSTALL:                                      #
+# Run this command in your virtual environment 👇          #
+#     pip install -r requirements.txt                     #
+##########################################################
